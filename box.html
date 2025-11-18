@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <title>Box model</title> 
+
+        <style>
+            body{
+                font-family:'Times New Roman', Times, serif;
+                background: linear-gradient(135deg, #b65c86 30%, #715cb9 30%, #a7a2a2 40%);
+                display: flex;
+                height: 200px;
+                margin: 30px;
+                justify-content: center;
+                align-items: center;
+
+                
+            }
+            .form-container{
+                background-color: rgb(218, 187, 187);
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+                width: 400px;
+                margin-top: 80px;
+            }
+            h2{
+                text-align: center;
+                margin-bottom: 20px;
+                color: blue;
+                font-weight: bold;
+            }
+            input{
+                width: 100%;
+                padding: 12px;
+                margin:10px 0;
+                border: 1px solid #1f3a5f;
+                box-sizing: border-box;
+            }
+            button{
+                width: 80%;
+                padding: 12px;
+                background-color: #1f3a5f;
+                border: none;
+                border-radius: 5px;
+                box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+                font-size: 16px;
+                cursor: pointer;
+                transition: background-color 0.4s ease;
+                
+
+          
+            }
+            button:hover{
+                background-color: #d3d6da;
+
+                
+            }
+            
+        </style>
+
+    </head>
+        <body>
+
+            <div class="form-container">
+                <h2>Login</h2>
+                <form>
+                    <input type="email" placeholder="email" rerquired>
+                    <input type="password" placeholder="password" required>
+                    <button type="submit">Login</button>
+
+                </form>
+                <div class="link">
+                    <p>Dont have an account? <a href=" register.html">Register here</a></p>
+                </div>
+
+            </div>
+        </body>
+</html>
